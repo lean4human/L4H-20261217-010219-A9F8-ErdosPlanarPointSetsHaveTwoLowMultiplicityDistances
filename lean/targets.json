@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010219-A9F8-ErdosPlanarPointSetsHaveTwoLowMultiplicityDistances",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "336e356d022a8d123e9542a735bea8e30d7663eae143a13a6d3ba31500b1a5ce",
+      "source": {
+        "revision": "4d7e3969fe4da3f4fd221c7b2f8ffe07a37f5db1",
+        "path": "README.md",
+        "sha256": "94de301a7c9b3f6d733c2bd9e4c139eb4c326156896ee58b6d22a35de85470e3",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems 132, #content, first question. The at-least-five-point range and equivalent formulation using the diameter are in Clemen, Dumitrescu, and Liu, arXiv:2505.04283v5, Section 1.1, Conjecture 1.1.",
+        "prior_credit": "Clemen, Dumitrescu, and Liu attribute the conjecture with the five-point threshold to Erdős. Hopf and Pannwitz proved the diameter bound. Clemen, Dumitrescu, and Liu report the cases of five and six points by Erdős and Fishburn and prove the conjecture for points in convex position and under a convex-layer condition."
+      },
+      "reading": {
+        "en": {
+          "statement": "If $n\\ge 5$, must $g(A)\\ge 2$?",
+          "title": "Two low-multiplicity distances in planar point sets (Erdős Problem 132, first question)",
+          "value": "This formalization asks for two distinct distance values under a common multiplicity threshold and covers every planar configuration with at least five points."
+        },
+        "zh": {
+          "statement": "如果 $n\\ge 5$，是否必有 $g(A)\\ge 2$？",
+          "title": "平面点集是否总有两种低重数距离（埃尔德什第 132 题第一问）",
+          "value": "该形式化在同一重数上界下要求有两个不同距离值，适用于至少五点的任意平面构型。"
+        }
+      }
+    }
+  }
 }
